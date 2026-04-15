@@ -1,0 +1,49 @@
+# ─── Virtual Environment ───
+venv/
+env/
+.venv/
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.so
+
+# ─── Jupyter Notebooks ───
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Data (raw data should not be committed — too large) ───
+data/raw/*.csv
+data/raw/*.zip
+data/raw/*.gz
+
+# ─── Model artifacts (large binary files) ───
+models/*.pkl
+models/*.joblib
+models/*.h5
+models/*.onnx
+
+# ─── MLflow ───
+mlruns/
+mlartifacts/
+
+# ─── Misc ───
+.env
+*.log
