@@ -1,4 +1,4 @@
-# ─── Virtual Environment ───
+# ─── Virtual Environments ───
 venv/
 env/
 .venv/
@@ -13,7 +13,7 @@ dist/
 build/
 *.so
 
-# ─── Jupyter Notebooks ───
+# ─── Jupyter ───
 .ipynb_checkpoints/
 *.ipynb_checkpoints
 
@@ -29,16 +29,29 @@ build/
 Thumbs.db
 desktop.ini
 
-# ─── Data (raw data should not be committed — too large) ───
+# ─── Data — raw CSVs are too large for git ───
 data/raw/*.csv
 data/raw/*.zip
 data/raw/*.gz
+backend/data/raw/*.csv
+backend/data/raw/*.zip
+backend/data/raw/*.gz
 
-# ─── Model artifacts (large binary files) ───
+# ─── Model artifacts ───
 models/*.pkl
 models/*.joblib
 models/*.h5
 models/*.onnx
+backend/models/*.pkl
+backend/models/*.joblib
+backend/models/*.h5
+backend/models/*.onnx
+
+# ─── Node / Frontend ───
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
 
 # ─── MLflow ───
 mlruns/
